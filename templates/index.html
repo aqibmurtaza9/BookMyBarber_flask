@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Flask Page</title>
+</head>
+<body>
+    {% extends "base.html" %}
+    
+
+    {% block content %}
+    
+    <h1>Welcome {{ name }} to Flask</h1>
+    <p>This page is rendered by Flask.</p>
+  
+    <ul>
+        {% for user in users %}
+            <li>{{ user }}</li>
+        {% endfor %}
+    </ul>
+  
+    {% endblock %}
+</body>
+</html>
